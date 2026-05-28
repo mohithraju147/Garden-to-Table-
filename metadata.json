@@ -1,0 +1,6 @@
+{
+  "name": "Garden to Table",
+  "description": "Hyper-local, elder-accessible farm-to-table delivery app for fresh vegetables and seasonal flowers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
